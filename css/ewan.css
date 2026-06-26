@@ -1,0 +1,27 @@
+*{
+	font-family: cursive;
+	padding: 0;
+	margin: 0;
+	text-decoration: none;
+	list-style: none;
+	box-sizing: border-box;
+}
+body{
+	font-family: montserrat;
+}
+#gradient-canvas {
+  height: 60vh;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 0% 100%);
+  --gradient-color-1: #432d2d;
+  --gradient-color-2: #e1c9a9;
+  --gradient-color-3: #a9612b;
+  --gradient-color-4: #432d2d;
+}
+h1{
+	color: black;
+}
